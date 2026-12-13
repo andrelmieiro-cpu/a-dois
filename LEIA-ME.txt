@@ -1,0 +1,5 @@
+A DOIS — primeira versão
+1. Abre index.html no computador para experimentar. Dados locais, sem exemplos fictícios.
+2. Para instalar: coloca index.html, manifest.json, sw.js e icon.png na raiz de um repositório GitHub Pages. Ativa Pages e abre o endereço HTTPS no Safari do iPhone > Partilhar > Adicionar ao ecrã principal.
+3. Sincronização opcional: em script.google.com cria um projeto, cola Code.gs, executa configurar e autoriza o acesso ao Drive. Consulta o registo de execução para obter a chave. Implementar > Nova implementação > Aplicação Web > executar como eu > acesso Qualquer pessoa. Copia o URL /exec. Em Conta, introduz URL e chave nos dois dispositivos. Nunca publiques a chave no GitHub. O ficheiro de dados fica privado no Drive; o serviço exige a chave. A ligação substitui os dados locais: exporta antes de ligar. Começa a usar a aplicação depois de ligar os dois dispositivos.
+4. A sincronização depende da configuração e permissões Google; não foi testada num serviço real. Em modo sincronizado, não são aceites alterações offline. Não partilhes a chave. Exporta backups periodicamente.
